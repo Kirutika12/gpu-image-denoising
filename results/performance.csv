@@ -1,0 +1,2 @@
+image,width,height,cpu_ms,gpu_ms,speedup,mean_abs_difference
+images/Lena.png,1666,1250,1.1913,230.2574,0.0052,0.4971
